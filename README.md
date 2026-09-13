@@ -21,7 +21,7 @@
 
 ---
 
-## Table of Contents ୨ৎ
+## Table of Contents ୨ৎ 
  
 - [Overview](#overview)
 - [Project Architecture](#project-architecture)
