@@ -21,7 +21,7 @@
 
 ---
 
-## Table of Contents ୨ৎ 
+## ***Table of Contents ୨ৎ*** 
  
 - [Overview](#overview)
 - [Project Architecture](#project-architecture)
@@ -41,7 +41,7 @@
 
 ---
 
-## Overview ୨ৎ
+## ***Overview ୨ৎ***
 
 An end-to-end Machine Learning project that predicts Airbnb room types across New York City. It spans the full ML lifecycle — from data exploration and feature engineering through model training, serialization, API development, and cloud deployment — resulting in a fully interactive web application rather than a standalone notebook.
 
